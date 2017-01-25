@@ -36,6 +36,7 @@ Returns a lua table of the controller all buttons state.
 port : 0 is 1 Player. 1 is 2 Player.
 
 * Return Table  
+
 ||key|val|
 |---|---|---|
 |Normal Key| [up,right,left,down,select,start,x,circle,square,triangle,l1,l2,l3,r1,r2,r3] | 0 is UnPushed. 1 is Pushed. |
