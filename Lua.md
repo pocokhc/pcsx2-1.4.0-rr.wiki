@@ -12,6 +12,9 @@ Signals to the emulator to resume emulation. Necessary for any lua script while 
 ###emu.pause()
 Pauses emulator when the current frame has finished emulating.
 
+###emu.unpause()
+UnPauses emulator.
+
 ###int emu.framecount()
 Returns the current frame count.
 
