@@ -1,23 +1,23 @@
-#summary pcsx2-1.4.0-rr v3.0 Lua Scripting Function List:
+#summary
+pcsx2-1.4.0-rr v3.0 Lua Scripting Function List.
 
-*Lua version is 5.3*
-See also [http://www.lua.org/manual/5.3/](Lua manual 5.3).
+#Lua version is 5.3
+See also [Lua manual 5.3](http://www.lua.org/manual/5.3/).
 
-*bit*
+#bit
 In lua 5.3 bit operations are officially supported.
 
-=emu=
-
-===emu.frameadvance()===
+#emu
+##emu.frameadvance()
 Signals to the emulator to resume emulation. Necessary for any lua script while loop or else the emulator will freeze!
 
-===emu.pause()===
+##emu.pause()
 Pauses emulator when the current frame has finished emulating.
 
-===int emu.framecount()===
+##int emu.framecount()
 Returns the current frame count.
 
-===~~int emu.lagcount()~~===
+##~~int emu.lagcount()~~
 No support.
 
 ===~~boolean emu.lagged()~~===
