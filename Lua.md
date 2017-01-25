@@ -6,19 +6,19 @@ See also [Lua manual 5.3](http://www.lua.org/manual/5.3/).
 In lua 5.3 bit operations are officially supported.[http://www.lua.org/manual/5.3/manual.html#3.4.2]
 
 #emu
-####emu.frameadvance()
+###emu.frameadvance()
 Signals to the emulator to resume emulation. Necessary for any lua script while loop or else the emulator will freeze!
 
-####emu.pause()
+###emu.pause()
 Pauses emulator when the current frame has finished emulating.
 
-####int emu.framecount()
+###int emu.framecount()
 Returns the current frame count.
 
-####~~int emu.lagcount()~~
+###~~int emu.lagcount()~~
 No support.
 
-####~~boolean emu.lagged()~~
+###~~boolean emu.lagged()~~
 No support.
 
 
@@ -28,61 +28,60 @@ No support.
 
 #joypad
 
-####table joypad.get(int port)
+###table joypad.get(int port)
 Returns a lua table of the controller all buttons state.  
-  
-*port  
 
+|port||
+|---|---|
 |0|1player|
 |1|2player|
 
-*Return Table  
-**Normal Key  
-key is [up,right,left,down,select,start,x,circle,square,triangle,l1,l2,l3,r1,r2,r3]
-val is 0 or 1
+* Return Table  
+** Normal Key  
+key : [up,right,left,down,select,start,x,circle,square,triangle,l1,l2,l3,r1,r2,r3]  
+val : 0 is UnPushed. 1 is Pushed.  
 
-|0|unPushed|
-|1|Pushed|
+** Analog Key
+key : [l_updown,l_leftright,r_updown,r_leftright]  
+val : 0~255  
 
-**Analog Key
-key is [l_updown,l_leftright,r_updown,r_leftright]
-val is 0~255
-
+|||
+|---|---|
 |0| max left/up |
 |127| neutral |
 |255| max right/down |
 
-####joypad.set(int port, table buttons)
+###joypad.set(int port, table buttons)
 Sets the buttons to be pressed next frame.
 
 
 #savestate
 
-####savestate.saveslot(int slotnum)
+###savestate.saveslot(int slotnum)
 Saves the current state to the savestate object.
 
-####savestate.loadslot(int slotnum)
+###savestate.loadslot(int slotnum)
 Loads the state of the savestate object as the current state.
 
 
 #movie
 
-####string movie.mode()
+###string movie.mode()
 Returns "record" if movie is recording, "playback" if movie is replaying input, or nil if there is no movie.
 
-####int movie.length()
+###int movie.length()
 Returns the length of the active movie, or otherwise 0.
 
-####string movie.author() / getauthor
+###string movie.author() / getauthor
 Returns the author info field of the movie file, or nil if there is no movie.
 
-####string movie.name() / getname
+###string movie.name() / getname
 Returns the name of the movie file, or nil if there is no movie.
 
-####int movie.rerecordcount()
+###int movie.rerecordcount()
 Returns the rerecord count of the active movie, or otherwise 0.
 
-####movie.stop() / close
+###movie.stop() / close
 Stops the movie.
 
 #~~gui~~
@@ -91,7 +90,7 @@ No support.
 
 #other
 
-####print(string)
+###print(string)
 Prints the message to the console.
 
 
