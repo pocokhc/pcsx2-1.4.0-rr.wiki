@@ -7,11 +7,14 @@
 |0x00|1byte|1|KeyMovie version|
 |0x01|1byte|0xCC|識別子|
 |0x02|50byte|"PCSX2-1.4.0-rr"|エミュレータ名|
-|0x34|50byte||著者名(任意で書き込み)|
+|0x34|50byte||author(任意で書き込み)|
 |0x66|50byte||cdrom名|
 |0x98|4byte|0|MaxFrame|
 |0x9C|4byte|0|UndoCount|
-|0xA0~|16byte * n||block情報がこの後続きます|
+|0xA0~|16byte * n||block情報がこの後続きます。|  
+
+※指定frame keyの計算方法  
+160byte(HEADER_SIZE) + n(frame) * 16byte(BLOCK_SIZE)  
 
 * block情報  
 0～6(6 byte) : 1Playerのキー情報  
