@@ -39,8 +39,8 @@ port : 0 is 1 Player. 1 is 2 Player.
 
 ||key|val|
 |---|---|---|
-|Normal Key| [up,right,left,down,select,start,x,circle,square,triangle,l1,l2,l3,r1,r2,r3] | 0 is UnPushed. 1 is Pushed. |
-|Analog Key| [l_updown,l_leftright,r_updown,r_leftright] | 0~255 , 0 is max left/up. 127 is neutral. 255 max right/down. |
+|Normal Key|up,right,left,down,select,start,x,circle,square,triangle,l1,l2,l3,r1,r2,r3| 0 is UnPushed. 1 is Pushed. |
+|Analog Key|l_updown,l_leftright,r_updown,r_leftright| 0~255 , 0 is max left/up. 127 is neutral. 255 max right/down. |
 
 
 ###joypad.set(int port, table buttons)
