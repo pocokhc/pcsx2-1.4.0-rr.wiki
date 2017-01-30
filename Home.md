@@ -15,7 +15,7 @@ pcsx2-1.4.0-rrは、[pcsx2-1.4.0](https://github.com/PCSX2/pcsx2)にTAS作成のための
 |Convert(v1.0~v1.2->v2.0)|KeyMovieフォーマットを変更したのでそれに合わせて古いバージョンのKeyMovieフォーマットが再生できるように変換します。|
 |Open KeyEditor Window...|KeyEditorのウィンドウを開きます。|
 ※Record,PlayともにStop状態で始まります。Pキーを押して再生してください。  
-※[KeyEditor](https://github.com/pocokhc/pcsx2-1.4.0-rr/wiki/KeyEditor)に関してはwikiへ  
+
 
 * ショートカットキー
 
@@ -27,6 +27,9 @@ pcsx2-1.4.0-rrは、[pcsx2-1.4.0](https://github.com/PCSX2/pcsx2)にTAS作成のための
 
 * Lua
 詳細は[wiki](/Lua)へ
+
+* KeyEditor
+詳細は[wiki](KeyEditor)へ  
 
 
 # ショートカットキーに関して
@@ -108,13 +111,10 @@ KeyEditorのタイトルがリアルタイムで更新されますのでそちらをご確認ください。
 
 * (PCSX2の)最新版でつくれる？  
 元の構造は極力いじっていない(つもり)ので、add TAS codeの箇所を適用すればPCSX2の最新版にも適用可能だと思います。  
-また、v1.5.0の安定板があればマージする予定です。
+また、公式のv1.5.0がreleaseされればマージする予定です。
 
 # その他
-githubは初心者であまり分かっていません。何か不備や問題があれば連絡ください。  
-また、こういうOSSに手を入れたことは今までないので暗黙の了解的な勝手はわかっていません。
-問題等あれば連絡いただければと思います。
-あと英語はほとんどできなく、PCSX2の情報を調べるのに苦労しています…  
+githubは初心者であまり分かっていません。何か不備や問題があれば連絡いただければと思います。  
 連絡用：pocopococpp198@gmail.com  
 
 
