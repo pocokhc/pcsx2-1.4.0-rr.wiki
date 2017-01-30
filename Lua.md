@@ -67,6 +67,9 @@ Returns the length of the active movie, or otherwise 0.
 ###string movie.author() / getauthor
 Returns the author info field of the movie file, or nil if there is no movie.
 
+###string movie.cdrom() / getcdrom
+Returns the name of the cdrom, or nil if there is no movie.
+
 ###string movie.name() / getname
 Returns the name of the movie file, or nil if there is no movie.
 
