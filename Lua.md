@@ -20,24 +20,24 @@ UnPauses を実行します。
 
 
 ###emu.registerbefore(function)
-※未実装
+※未実装  
 フレーム前に関数を実行します。
 
 
 ###emu.registerafter(function)
-※未実装
+※未実装  
 フレーム後に関数を実行します。
 
 ###emu.registerexit(function)
-※未実装
+※未実装  
 lua終了時に関数を実行します。
 
 
 ###~~int emu.lagcount()~~
-※未実装
+※未実装  
 
 ###~~boolean emu.lagged()~~
-※未実装
+※未実装  
 
 
 #memory
@@ -47,27 +47,30 @@ lua終了時に関数を実行します。
 ※あと、PCSX2v1.4.0にはメモリ検索機能はありません。  
 
 ### int memory.readXXX(int addrss, string cpu)
-メモリの指定したアドレスの値を取得します。
-*int memory.readbyte(int) / readbyteunsigned
-*int memory.readword(int) / readwordunsigned / readshort / readshortunsigned
-*int memory.readdword(int) / readdwordunsigned / readlong / readlongunsigned
+メモリの指定したアドレスの値を取得します。  
+int memory.readbyte(int,string)  
+int memory.readbytesigned(int,string)  
+int memory.readword(int,string)  
+int memory.readwordsigned(int,string)  
+int memory.readdword(int,string)  
+int memory.readdwordsigned(int,string)  
 
 ### memory.writeXXX(int addrss, int val, string cpu)
 メモリの指定したアドレスに値を書き込みます。  
-*memory.writebyte(int addr, int val)  
-*memory.writedword(int addr, int val) / writelong  
+memory.writebyte(int addr, int val ,string)  
+memory.writedword(int addr, int val ,string)  
 ※(wordは未実装です)  
 
 
 #joypad
 ゲームへの入力情報を扱います。  
 処理順序としては  
-1. KeyBoard/PADからの入力  
+1. キーボード/PADからの入力  
 2. KeyMovieの処理  
 3. Luaの処理  
 となっています。  
   
-portは0(1Player)または1(2Player)の値をとります。
+portは0(1Player)または1(2Player)の値をとります。  
 Key情報が格納されたtableの情報は以下の通りです。  
 
 ||key|val|
@@ -119,7 +122,7 @@ Key情報が格納されたtableの情報は以下の通りです。
 再生中のKeyMovieを止めます。
 
 #~~gui~~
-※未実装
+※未実装  
 
 
 #その他
