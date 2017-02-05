@@ -26,7 +26,7 @@ pcsx2-1.4.0-rrは、[pcsx2-1.4.0](https://github.com/PCSX2/pcsx2)にTAS作成のための
 |R|キームービーの再生モードと録画モードの切り替え|
 
 ### Lua
-詳細は[wiki](/Lua)へ
+詳細は[wiki](Lua)へ
 
 ### KeyEditor
 詳細は[wiki](KeyEditor)へ  
