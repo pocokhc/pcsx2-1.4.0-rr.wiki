@@ -20,16 +20,16 @@ UnPauses を実行します。
 
 
 ###emu.registerbefore(function)
-※未実装  
 フレーム前に関数を実行します。
 
 
 ###emu.registerafter(function)
-※未実装  
-フレーム後に関数を実行します。
+フレーム後に関数を実行します。  
+実装としてはregisterbeforeの前に実行するだけです。  
+registerbeforeで十分だと思います。  
+
 
 ###emu.registerexit(function)
-※未実装  
 lua終了時に関数を実行します。
 
 
@@ -123,6 +123,14 @@ Key情報が格納されたtableの情報は以下の通りです。
 
 #~~gui~~
 ※未実装  
+
+
+#lua
+
+###close()
+luaスクリプトを閉じます。  
+lua実行中の途中で終了したい場合に使ってください。明示的に使う必要はありません。  
+
 
 
 #その他
