@@ -14,6 +14,7 @@ pcsx2-1.4.0-rrは、[pcsx2-1.4.0](https://github.com/PCSX2/pcsx2)にTAS作成のための
 |Convert(p2m->p2m2)|旧pcsx2-rrのKeyMovieファイルを再生できるように変換します。ただうまく同期がとれていません。|
 |Convert(v1.0~v1.2->v2.0 later)|KeyMovieフォーマットを変更したのでそれに合わせて古いバージョンのKeyMovieフォーマットが再生できるように変換します。|
 |Open KeyEditor Window...|KeyEditorのウィンドウを開きます。|
+
 ※NewRecord,PlayともにStop状態で始まります。Pキーを押して再生してください。  
 
 
@@ -40,7 +41,7 @@ F5,F7,PAGE_UP,DELETE,HOME,INSERT キーは使用しない方が無難です。
 
 
 # キームービー作成想定手順(2017/4/9更新)
-(desync対応手順)  
+  (desync対応手順)  
 1. CDDVD(急速)でとりあえず起動し、少し進めます。  
 2. Movie→NewRecord/Playでキーファイルを読み込みます。  
 3. もう一度CDDVD(急速)で最初から再生します。  
@@ -65,11 +66,11 @@ F5,F7,PAGE_UP,DELETE,HOME,INSERT キーは使用しない方が無難です。
 
 
 ## desyncに関して
-* 初回起動時(CDDVD起動)と2回目以降の起動(CDDVD再起動)による cpuRegs.cycle の差異が確認できています。  
+* 初回起動(CDDVD起動)と2回目以降の起動(CDDVD再起動)による cpuRegs.cycle の差異が確認できています。  
 これにより長時間起動するとframeがずれる(本当に関連があるかは不明です)場合があります。  
 
 * QS/QLミスによるキーフレームの上書き  
-QS/QLの状態とキーフレームはフレーム数しか関連がありません。間違った上書きは注意してください。  
+QS/QLの状態とキーフレームはフレーム数しか関連がありません。間違った上書きはご注意ください。  
 
 * cddvdに保存されている現在時刻は現状保存していません(次回更新で適用予定)
 
